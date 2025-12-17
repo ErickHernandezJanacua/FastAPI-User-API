@@ -15,5 +15,3 @@ This project was created to practice backend development concepts and API struct
 - FastAPI
 - Uvicorn
 - Pydantic
-
-## Project Structure
